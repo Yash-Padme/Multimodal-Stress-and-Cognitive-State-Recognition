@@ -1,0 +1,29 @@
+{
+  "model": "HABC (CNN + BiLSTM + Attention)",
+  "dataset": "WESAD",
+  "num_samples": 6569,
+  "num_classes": 3,
+  "num_subjects": 15,
+  "experiments": [
+    "Exp1: Cross-Subject (LOSO + Cross-Subject Split)",
+    "Exp2: Ablation Study (5 variants)",
+    "Exp3: Robustness (Gaussian Noise + Missing Data)",
+    "Exp4: Statistical Significance (t-test + Wilcoxon)",
+    "Exp8: Confusion Matrix (raw + normalized)",
+    "Exp10: Class-Wise Metrics + Per-Class F1 chart"
+  ],
+  "output_files": [
+    "sanity_training_curves.png",
+    "exp2_ablation.png",
+    "exp3_robustness.png",
+    "exp8_confusion_matrix.png",
+    "exp8_confusion_matrix_norm.png",
+    "exp10_per_class_f1.png",
+    "exp1_cross_subject.json",
+    "exp2_ablation.json",
+    "exp3_robustness.json",
+    "exp4_significance.json",
+    "exp10_classwise.json",
+    "master_summary.json"
+  ]
+}
